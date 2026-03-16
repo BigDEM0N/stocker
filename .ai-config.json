@@ -1,0 +1,58 @@
+{
+    "name": "stoker-ai-config",
+    "version": "1.0.0",
+    "description": "AI 助手配置文件，用于自动查找和应用项目知识库",
+    "knowledgeBase": {
+        "skills": {
+            "path": "foundation/skills",
+            "autoApply": true,
+            "triggers": [
+                "开发",
+                "实现",
+                "优化",
+                "重构"
+            ]
+        },
+        "rules": {
+            "path": "foundation/rules",
+            "autoApply": true,
+            "triggers": [
+                "规范",
+                "标准",
+                "最佳实践",
+                "代码审查"
+            ]
+        },
+        "memory": {
+            "path": "foundation/memory",
+            "autoApply": true,
+            "triggers": [
+                "经验",
+                "历史",
+                "之前",
+                "类似问题"
+            ]
+        },
+        "problems": {
+            "path": "foundation/problems",
+            "autoApply": true,
+            "triggers": [
+                "问题",
+                "bug",
+                "错误",
+                "异常"
+            ]
+        }
+    },
+    "autoMode": {
+        "enabled": true,
+        "preDevCheck": true,
+        "postDevSummary": true,
+        "contentManagement": true
+    },
+    "responseFormat": {
+        "includeReferences": true,
+        "showAppliedRules": true,
+        "suggestUpdates": true
+    }
+}
